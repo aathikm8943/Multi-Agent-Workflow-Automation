@@ -1,7 +1,21 @@
 [project]
 name = "multi-agent-workflow-automation"
 version = "0.1.0"
-description = "Add your description here"
+description = "FastAPI backend with a LangGraph-inspired multi-agent pipeline, Redis memory, and React frontend."
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "fastapi[all]>=0.109.0",
+    "uvicorn[standard]>=0.23.0",
+    "redis[asyncio]>=5.0",
+    "pydantic>=2.7.0",
+    "httpx>=0.24.0",
+    "python-dotenv>=1.0.0",
+    "langgraph>=0.1.0",
+    "mem0-client>=0.1.0",
+    "langfuse-sdk>=0.1.0"
+]
+
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
