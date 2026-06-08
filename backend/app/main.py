@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-from .api.routers import api_router
+from .api.routers import router as api_router
 from .core.dependencies import redis_client
 
 app = FastAPI(

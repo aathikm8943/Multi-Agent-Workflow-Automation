@@ -1,5 +1,5 @@
-from pydantic import BaseSettings, Field
-
+from pydantic import Field
+from pydantic_settings import BaseSettings
 
 class Settings(BaseSettings):
     redis_url: str = Field("redis://redis:6379/0", env="REDIS_URL")

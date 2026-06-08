@@ -1,1 +1,4 @@
 .venv/*
+
+# Ignore node_modules for frontend
+frontend/node_modules/*

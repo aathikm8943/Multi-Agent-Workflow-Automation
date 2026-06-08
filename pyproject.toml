@@ -12,10 +12,14 @@ dependencies = [
     "httpx>=0.24.0",
     "python-dotenv>=1.0.0",
     "langgraph>=0.1.0",
-    "mem0-client>=0.1.0",
-    "langfuse-sdk>=0.1.0"
+    "mem0ai>=0.1.0",
+    "langfuse-sdk>=0.1.0",
+    "pydantic-settings>=2.14.1",
 ]
 
 [build-system]
 requires = ["setuptools>=65.0", "wheel"]
 build-backend = "setuptools.build_meta"
+
+[tool.uv]
+package = false
